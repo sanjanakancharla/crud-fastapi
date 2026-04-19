@@ -1,0 +1,4 @@
+SQLlite, sqlAlchemy 
+
+Python
+FastAPI
